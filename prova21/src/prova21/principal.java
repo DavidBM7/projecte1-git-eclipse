@@ -6,6 +6,7 @@ public class principal {
 		// TODO Auto-generated method stub
 		System.out.print("Hola mundo java-git");
 		System.out.print("Segon missatge");
+		System.out.print("Tercer missatge");
 	}
 
 }
